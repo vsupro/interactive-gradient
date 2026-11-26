@@ -1,0 +1,47 @@
+{
+  "name": "interactive-gradient-vite",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "npm run build:lib && npm run build:demo && node scripts/package-demo.mjs",
+    "preview": "vite preview --host 0.0.0.0",
+    "build:demo": "vite build",
+    "build:lib": "vite build --config vite.lib.config.js && node scripts/copy-types.mjs",
+    "prepack": "npm run build:lib"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "description": "A reusable React WebGL flowing gradient with live color and motion controls.",
+  "license": "MIT",
+  "main": "./lib/index.js",
+  "module": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "import": "./lib/index.js"
+    },
+    "./style.css": "./lib/style.css"
+  },
+  "files": [
+    "lib",
+    "src/InteractiveGradient.jsx",
+    "src/shaders.js",
+    "src/palette.js",
+    "src/gradient.css"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0 || ^19.0.0"
+  }
+}
