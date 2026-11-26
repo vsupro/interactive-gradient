@@ -2,6 +2,9 @@
 
 An animated, cursor-responsive fluid gradient. It uses native WebGL (no Three.js or video).
 
+[![Explore Live Demo](https://img.shields.io/badge/EXPLORE-LIVE_DEMO-242424?style=for-the-badge&logo=github&logoColor=white)](https://vsupro.github.io/interactive-gradient/)
+
+
 ## Reuse
 
 Copy `src/InteractiveGradient.jsx` and `src/shaders.js` into your React project. The component expects these three CSS rules (included in `src/styles.css`):
