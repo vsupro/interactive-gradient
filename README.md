@@ -1,24 +1,6 @@
 # Interactive Flow Gradient — React + Vite
 
-An animated, cursor-responsive pink/purple fluid gradient, inspired by the reference video of Daniel Petho's portfolio. **This is an original approximation, not his source code.** It uses native WebGL (no Three.js or video), with real clickable HTML layered over the shader.
-
-## Run
-
-Requires Node.js 20.19+ (or a newer supported LTS release).
-
-```bash
-npm install
-npm run dev
-```
-
-Open the local URL Vite prints, usually http://localhost:5173.
-
-For production:
-
-```bash
-npm run build
-npm run preview
-```
+An animated, cursor-responsive fluid gradient. It uses native WebGL (no Three.js or video).
 
 ## Reuse
 
@@ -49,15 +31,7 @@ Copy `src/InteractiveGradient.jsx` and `src/shaders.js` into your React project.
 
 Change the `rose`, `peach`, `lilac`, `violet`, and `ink` vectors at the bottom of `src/shaders.js`. Adjust `ribbon`, `ridges`, and `darkVeins` for more or fewer purple folds. Increase `0.20` and `0.18` in the pointer warp for stronger cursor response, or adjust the smoothing in `InteractiveGradient.jsx` for slower/faster reaction.
 
-Note: this shader approximates the visual from the provided recording and is not claimed to be the exact implementation used on the original website.
-
 
 ## Reusable React component
 
 Run `npm run build` to build the library, demo, and downloadable npm archive. Import `InteractiveGradient` and `interactive-gradient-vite/style.css` from the package. Customize `colors`, `speed`, `intensity`, and `paused`. All five palette colors can also be edited in the demo.
-
-## Header and themes
-
-The header uses the original vector logo from https://vsupro.com/, saved locally as `public/vsupro-logo.svg`, with the wordmark/divider treatment from the Black Friday Studio project. The logo links to the portfolio. Both contact links open `mailto:vladasupro@gmail.com`.
-
-The hero contact button uses translucent layered glass, backdrop blur, and inset highlights. The header theme button reverses page, text, control, and code-panel colors, inverts the logo, and dims the gradient while preserving its editable palette. It starts with the saved choice (or system preference) and remembers manual changes in local storage. The button supports keyboard activation and exposes its state to assistive technology.
